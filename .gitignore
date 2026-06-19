@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dataset/
+*.h5
+*.keras
+.env
+.DS_Store
+.vscode/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
